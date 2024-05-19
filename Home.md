@@ -1,5 +1,7 @@
 # Welcome to the hello-world wiki!
 
+<img srx = './스크린샷 2024-05-04 093549.png' width = '80%' height = '80%> 
+
 ---
 
 ## 프로젝트 구성
